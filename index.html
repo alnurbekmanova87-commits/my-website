@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8eef2">
+  <title>Бекманова Алнур | Жеке веб-сайт</title>
+  <style>
+    :root {
+      --pink: #c87998;
+      --deep: #593b4a;
+      --soft: #f8eef2;
+      --cream: #fffaf7;
+      --text: #44363d;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: var(--text);
+      background: var(--cream);
+      line-height: 1.65;
+    }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(255,250,247,.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid #f0dfe6;
+    }
+    nav {
+      max-width: 1080px; margin: auto; padding: 14px 22px;
+      display: flex; align-items: center; justify-content: space-between; gap: 18px;
+    }
+    .brand { font-weight: 800; color: var(--deep); letter-spacing: .4px; }
+    .links { display: flex; gap: 20px; flex-wrap: wrap; }
+    .links a { color: var(--deep); text-decoration: none; font-size: .95rem; }
+    .links a:hover { color: var(--pink); }
+    .hero {
+      min-height: 78vh; display: grid; place-items: center; text-align: center;
+      padding: 80px 22px;
+      background: radial-gradient(circle at 20% 20%, #f7dfe8, transparent 35%),
+                  radial-gradient(circle at 85% 75%, #f2e3d9, transparent 32%), var(--soft);
+    }
+    .hero-inner { max-width: 760px; }
+    .eyebrow { color: var(--pink); font-weight: 700; letter-spacing: 2px; text-transform: uppercase; font-size: .8rem; }
+    h1 { color: var(--deep); font-size: clamp(2.5rem, 7vw, 4.8rem); line-height: 1.1; margin: 14px 0; }
+    .hero p { font-size: 1.15rem; max-width: 620px; margin: 0 auto 28px; }
+    .button {
+      display: inline-block; padding: 12px 25px; border-radius: 30px;
+      background: var(--pink); color: white; text-decoration: none; font-weight: 700;
+      box-shadow: 0 8px 22px #c8799833;
+    }
+    section { max-width: 1000px; margin: auto; padding: 76px 22px; }
+    .section-title { color: var(--deep); text-align: center; font-size: 2rem; margin: 0 0 12px; }
+    .section-sub { text-align: center; color: #887780; margin: 0 auto 34px; max-width: 620px; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 28px; align-items: center; }
+    .photo-placeholder {
+      min-height: 300px; border-radius: 26px; display: grid; place-items: center;
+      text-align: center; padding: 25px; color: #8c6577;
+      background: linear-gradient(145deg, #f4dce6, #f8eee2);
+      border: 2px dashed #d9a9bd;
+    }
+    .photo-placeholder span { display: block; font-size: 3rem; margin-bottom: 8px; }
+    .card {
+      background: white; border: 1px solid #f1e4e9; border-radius: 22px;
+      padding: 25px; box-shadow: 0 10px 30px #593b4a0a;
+    }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card h3 { color: var(--deep); margin-top: 0; }
+    .icon { font-size: 2rem; }
+    .quote {
+      background: var(--soft); border-radius: 26px; text-align: center;
+      padding: 38px 24px; color: var(--deep); font-size: 1.25rem; font-style: italic;
+    }
+    .contact { text-align: center; }
+    footer { background: #593b4a; color: #fff4f8; text-align: center; padding: 22px; font-size: .9rem; }
+    @media (max-width: 700px) {
+      nav { align-items: flex-start; flex-direction: column; }
+      .links { gap: 12px; }
+      .about-grid, .cards { grid-template-columns: 1fr; }
+      section { padding: 58px 18px; }
+      .hero { min-height: 70vh; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="brand">АЛНУР ♡</div>
+      <div class="links">
+        <a href="#home">Басты бет</a>
+        <a href="#about">Мен туралы</a>
+        <a href="#interests">Қызығушылықтарым</a>
+        <a href="#contact">Байланыс</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="eyebrow">Жеке веб-сайтыма қош келдіңіз!</div>
+        <h1>Сәлем! Мен —<br>Бекманова Алнур</h1>
+        <p>Бұл — мен туралы, қызығушылықтарым мен мақсаттарым жайлы шағын жеке парақшам.</p>
+        <a class="button" href="#about">Танысу</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">Мен туралы</h2>
+      <p class="section-sub">Өзім, оқуым және алға қойған мақсаттарым туралы.</p>
+      <div class="about-grid">
+        <div class="photo-placeholder">
+          <div><span>📷</span><strong>Осы жерге өз суретіңді қой</strong><br><small>Кейін фотоны index.html файлына қосуға болады</small></div>
+        </div>
+        <div class="card">
+          <h3>Қысқаша таныстыру</h3>
+          <p>Менің атым — Алнур. Мен білім алуға, жаңа нәрселерді үйренуге және өзімді дамытуға қызығамын.</p>
+          <p>Биотехнология саласында білім алып, болашақта өз мамандығымның білікті иесі болуды мақсат етемін.</p>
+          <p>Әр күнді пайдалы өткізіп, жаңа тәжірибе жинауға тырысамын.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="interests">
+      <h2 class="section-title">Менің қызығушылықтарым</h2>
+      <p class="section-sub">Бос уақытымда көңіл бөлетін сүйікті істерім.</p>
+      <div class="cards">
+        <div class="card"><div class="icon">📚</div><h3>Кітап оқу</h3><p>Бос уақытымда кітап оқып, жаңа ойлар мен пайдалы ақпарат алғанды ұнатамын.</p></div>
+        <div class="card"><div class="icon">🎬</div><h3>Кино көру</h3><p>Әртүрлі жанрдағы фильмдерді көріп, қызықты оқиғалармен танысқанды жақсы көремін.</p></div>
+        <div class="card"><div class="icon">🌱</div><h3>Жаңа білім</h3><p>Жаңа тақырыптарды зерттеп, шығармашылық және кәсіби қабілеттерімді дамытамын.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="quote">«Үлкен жетістіктер кішкентай қадамдардан басталады.»</div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2 class="section-title">Байланыс</h2>
+      <p class="section-sub">Назар аударғаныңызға рақмет!</p>
+      <a class="button" href="#home">Басты бетке оралу ↑</a>
+    </section>
+  </main>
+
+  <footer>© 2026 Бекманова Алнур · Жеке веб-сайт</footer>
+</body>
+</html>
